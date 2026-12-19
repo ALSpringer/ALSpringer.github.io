@@ -54,12 +54,17 @@ ol
 
 img,
 pre,
-iframe
+iframe,
+video
 	max-width: 100%
 
 img,
-pre
+pre,
+video
 	border-radius: 4px
+
+video
+	height: auto
 
 figcaption
 	position: relative
@@ -75,6 +80,40 @@ figcaption
 
 	@media #{$mobile}
 		font-size: 1.2rem
+
+figure.post-media
+	margin: 28px 0
+
+	img,
+	video
+		display: block
+		margin: 0 auto
+		height: auto
+
+	figcaption
+		position: static
+		top: auto
+		margin-top: 10px
+		line-height: 1.5
+
+figure.post-clip
+	video
+		max-width: 420px
+		width: 100%
+
+aside.post-note
+	margin: 32px 0
+	padding: 18px 20px
+	border-left: 3px solid $delta
+	background: #fafafa
+	border-radius: 4px
+
+	h3
+		margin-top: 0
+		margin-bottom: 10px
+
+	p:last-child
+		margin-bottom: 0
 
 blockquote
 	padding-left: 15px
