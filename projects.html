@@ -10,6 +10,9 @@ title: Projects
                     <aside><time datetime="{{ post.date | date:"%d-%m-%Y" }}">{{ post.date | date: "%b %d %Y" }}</time></aside>
                     <h3 class="title">{{ post.title }}</h3>
                 </a>
+                {% if post.projectUrl %}
+                    <p class="project-direct-link"><a href="{{ post.projectUrl }}">{{ post.projectLinkText | default: post.projectUrl }}</a></p>
+                {% endif %}
             </div>
         {% endif %}
     {% endfor %}

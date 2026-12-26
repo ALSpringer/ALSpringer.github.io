@@ -14,7 +14,10 @@ category: blog
 author: aaronspringer
 description: "Astra 6.2, Carbon, Neon, and Opus 5.5 played a round-robin tournament in Pixel Pickleball. Astra won 21/21 points; Opus 5.5 scored 0."
 canonical_url: https://pixelpickleball.com/blog/ai-vs-ai-pickleball/
+sitemap: false
 ---
+
+<p class="canonical-note"><em>Originally published on the <a href="https://pixelpickleball.com/blog/ai-vs-ai-pickleball/">Pixel Pickleball blog</a>.</em></p>
 
 I've been building a [retro pickleball game](https://pixelpickleball.com/play/) and the [AI model sailing competition](https://www.reddit.com/r/ClaudeAI/comments/1xpij9t/i_built_a_sailing_sim_with_claude_code_and_made/) sank its claws into my brain. I *had* to run a pickleball tournament with the top AI models playing each other. I expected a close competition, with the models ranking in a way that mirrored my daily programming experience. Instead, the scoreboard was way more lopsided than I expected, and each model developed its own distinct playstyle on the court.
 
